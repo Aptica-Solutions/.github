@@ -18,14 +18,6 @@ Aptica helps healthcare, financial services, and content-heavy operations modern
 
 One size fits one: solutions built around how each business actually works, delivered through a standardized operations method.
 
-## Proof, in the open
-
-MIT-licensed and publicly inspectable — the standard of openness we hold our own deliverables to.
-
-- **[AI Workflow Enablement Platform](https://github.com/Aptica-Solutions/a-portfolio-clinical-summary)** — a shipped, production clinical document pipeline: 80–85% reduction in manual documentation effort, ~$0.05 per document, PHI boundary redaction, and a full per-run audit trail.
-- **[runmeter](https://github.com/Aptica-Solutions/a-mcp-runmeter)** — an MCP server that gives any LLM or agent workflow cost and reliability telemetry.
-- **[Agentic Delivery Pipeline](https://github.com/Aptica-Solutions/a-agentic-delivery-pipeline)** — a skills-driven delivery pipeline that carries a raw requirement to a governed, documented, deployed solution, with a human in the loop at every gate that matters.
-
 ## Start here
 
 Begin with an **AI Workflow Risk and Opportunity Assessment**, or start small with an **AI Workflow Audit + First Agent Build**.
